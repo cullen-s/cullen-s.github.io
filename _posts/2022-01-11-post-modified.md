@@ -1,6 +1,9 @@
 ---
 title: "Random Numbers"
 last_modified_at: 2022-01-11T16:20:02-05:00
+header:
+  overlay_image: /assets/images/pwdgenheader.png
+  overlay_filter: 0.5
 categories:
   - Blog
 tags:
